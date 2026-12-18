@@ -90,7 +90,7 @@ Koetche = [
   "Microsoft tracker",
   "Samsung tracker",
   "TikTok-A tracker",
-#  "Xiaomi tracker",
+  "Xiaomi tracker",
 #  "Vivo tracker",
 #  "Oppo / Realme tracker",
   "Spam TLDS"
@@ -124,11 +124,11 @@ SunshineCity = [
   "Amazon tracker",
 #  "Apple tracker",
   "Huawei tracker",
-#  "LG webOS tracker",
+  "LG webOS tracker",
   "Microsoft tracker",
   "Samsung tracker",
   "TikTok-A tracker",
-#  "Xiaomi tracker",
+  "Xiaomi tracker",
 #  "Vivo tracker",
 #  "Oppo / Realme tracker",
   "Spam TLDS"
@@ -169,6 +169,25 @@ Travel = [
   "Xiaomi tracker",
   "Vivo tracker",
   "Oppo / Realme tracker",
+  "Spam TLDS"
+#  "Referral Allow",
+#  "META Tracker Allow",
+#  "Microsoft Allow",
+#  "Known issues Allow"
+]
+IoT-containers = [
+  "Badware Hoster",
+  "Most Abused TLDs",
+#  "Amazon tracker",
+#  "Apple tracker",
+#  "Huawei tracker",
+#  "LG webOS tracker",
+#  "Microsoft tracker",
+#  "Samsung tracker",
+#  "TikTok-A tracker",
+#  "Xiaomi tracker",
+#  "Vivo tracker",
+#  "Oppo / Realme tracker",
   "Spam TLDS"
 #  "Referral Allow",
 #  "META Tracker Allow",
