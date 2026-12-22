@@ -25,7 +25,7 @@ dry_run = false
 
 [profiles]
 # Exact names of your ControlD profiles (case-sensitive).
-names = ["Caisee", "Koetche", "SunshineCity", "NeverSauna", "Travel", "Tzeemair", "IoT-containers"]
+names = ["Caisee", "Koetche", "SunshineCity", "NeverSauna", "Travel", "Tzeemair"]
 
 # =============================================================================
 # FOLDER DEFINITIONS
@@ -169,25 +169,6 @@ Travel = [
   "Xiaomi tracker",
   "Vivo tracker",
   "Oppo / Realme tracker",
-  "Spam TLDS"
-#  "Referral Allow",
-#  "META Tracker Allow",
-#  "Microsoft Allow",
-#  "Known issues Allow"
-]
-IoT-containers = [
-  "Badware Hoster",
-  "Most Abused TLDs",
-#  "Amazon tracker",
-#  "Apple tracker",
-#  "Huawei tracker",
-#  "LG webOS tracker",
-#  "Microsoft tracker",
-#  "Samsung tracker",
-#  "TikTok-A tracker",
-#  "Xiaomi tracker",
-#  "Vivo tracker",
-#  "Oppo / Realme tracker",
   "Spam TLDS"
 #  "Referral Allow",
 #  "META Tracker Allow",
